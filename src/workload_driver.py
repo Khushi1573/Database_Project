@@ -205,8 +205,9 @@ def run_sysbench_phase(
         "--report-interval=1",
     ]
     if seed is not None:
-        # sysbench --rand-seed expects a 32-bit unsigned int
-        cmd.append(f"--rand-seed={int(seed) & 0xFFFFFFFF}")
+        # sysbench 1.0.20 rejects --rand-seed values above INT_MAX (2**31 - 1),
+        # so keep the low 31 bits (seeds already below 2**31 are unchanged).
+        cmd.append(f"--rand-seed={int(seed) & 0x7FFFFFFF}")
     cmd.append("run")
 
     start_ts = time.time()

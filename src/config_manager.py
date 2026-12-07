@@ -373,7 +373,6 @@ def _bootstrap_users(instance: Instance, creds: DBCredentials) -> None:
             (creds.audit_user, creds.audit_password),
         )
         cur.execute("GRANT SELECT ON performance_schema.* TO %s@'%%'", (creds.audit_user,))
-        cur.execute("GRANT SELECT ON information_schema.* TO %s@'%%'", (creds.audit_user,))
         cur.execute("GRANT SELECT ON bench.* TO %s@'%%'", (creds.audit_user,))
         cur.execute("GRANT PROCESS, REPLICATION CLIENT, SYSTEM_VARIABLES_ADMIN ON *.* TO %s@'%%'", (creds.audit_user,))
 
@@ -476,7 +475,16 @@ def provision(
             f"(last error: {last_error})"
         )
 
-    _bootstrap_users(instance, creds)
+    try:
+        _bootstrap_users(instance, creds)
+    except Exception:
+        # The caller never receives `instance`, so it cannot clean up; a leaked
+        # container would block a retry of this run_id with a name conflict.
+        try:
+            destroy(instance)
+        except Exception:  # noqa: BLE001
+            pass
+        raise
     return instance
 
 

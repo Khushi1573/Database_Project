@@ -1,0 +1,87 @@
+{
+  "Fs": 0.0,
+  "Uh": 0.2512186031456458,
+  "adaptation_times": [
+    {
+      "adaptation_time_s": 2.783,
+      "cell_id": "D",
+      "detail": "stabilized at t=303.12s (dt=2.78s)",
+      "epsilon": 0.02,
+      "median_window": 5,
+      "method": "moving_median(5)+range_band(W=10,eps=0.02)",
+      "stabilization_window": 10,
+      "stabilized": true,
+      "steady_value": 0.3164687661331957,
+      "transition_no": 1,
+      "transition_t": 300.3421766757965
+    },
+    {
+      "adaptation_time_s": 1.395,
+      "cell_id": "D",
+      "detail": "stabilized at t=602.28s (dt=1.39s)",
+      "epsilon": 0.02,
+      "median_window": 5,
+      "method": "moving_median(5)+range_band(W=10,eps=0.02)",
+      "stabilization_window": 10,
+      "stabilized": true,
+      "steady_value": 0.24939575086154936,
+      "transition_no": 2,
+      "transition_t": 600.8872306346893
+    }
+  ],
+  "audit_record": {
+    "Fs": 0,
+    "built_columns": "k",
+    "built_type": "BTREE",
+    "built_unique": false,
+    "cell": "D",
+    "columns_match": true,
+    "engine": "INNODB",
+    "explain_key": "idx_k",
+    "index": "idx_k",
+    "index_usage_confirmed": true,
+    "notes": "INNODB built BTREE for a HASH request",
+    "requested_columns": "k",
+    "requested_type": "HASH",
+    "requested_unique": false,
+    "sources_agree": true,
+    "type_match": false,
+    "unique_match": true
+  },
+  "cell": "D",
+  "continuity_warnings": [],
+  "cpu_sets": {
+    "driver": "0-1",
+    "mysql": "2-3"
+  },
+  "dataset_fallback": false,
+  "derived_seed": 9097601209533962330,
+  "git_commit_hash": "4ac5acf21eda0f4124c69405d98a9a11a70898f0",
+  "image_tag": "mysql:8.4",
+  "mysql_version": "mysql:8.4",
+  "phase_timestamps": [
+    {
+      "end_ts": 1796624412.6050313,
+      "phase_no": 1,
+      "read_pct": 95,
+      "start_ts": 1796624112.2628546
+    },
+    {
+      "end_ts": 1796624713.1500852,
+      "phase_no": 2,
+      "read_pct": 10,
+      "start_ts": 1796624412.6050313
+    },
+    {
+      "end_ts": 1796625013.4615278,
+      "phase_no": 3,
+      "read_pct": 95,
+      "start_ts": 1796624713.1500852
+    }
+  ],
+  "repeat": 4,
+  "retries": 0,
+  "rows": 1000000,
+  "run_id": "D_r4",
+  "status": "success"
+}

@@ -1,0 +1,60 @@
+{
+  "Fs": 0.0,
+  "Uh": 0.0,
+  "adaptation_times": [],
+  "audit_record": {
+    "Fs": 0,
+    "built_columns": "k",
+    "built_type": "BTREE",
+    "built_unique": false,
+    "cell": "C",
+    "columns_match": true,
+    "engine": "INNODB",
+    "explain_key": "idx_k",
+    "index": "idx_k",
+    "index_usage_confirmed": true,
+    "notes": "INNODB built BTREE for a HASH request",
+    "requested_columns": "k",
+    "requested_type": "HASH",
+    "requested_unique": false,
+    "sources_agree": true,
+    "type_match": false,
+    "unique_match": true
+  },
+  "cell": "C",
+  "continuity_warnings": [],
+  "cpu_sets": {
+    "driver": "0-1",
+    "mysql": "2-3"
+  },
+  "dataset_fallback": false,
+  "derived_seed": 14335551863804130910,
+  "git_commit_hash": "4ac5acf21eda0f4124c69405d98a9a11a70898f0",
+  "image_tag": "mysql:8.4",
+  "mysql_version": "mysql:8.4",
+  "phase_timestamps": [
+    {
+      "end_ts": 1796641548.6941907,
+      "phase_no": 1,
+      "read_pct": 95,
+      "start_ts": 1796641248.397922
+    },
+    {
+      "end_ts": 1796641849.0235791,
+      "phase_no": 2,
+      "read_pct": 10,
+      "start_ts": 1796641548.6941907
+    },
+    {
+      "end_ts": 1796642149.311461,
+      "phase_no": 3,
+      "read_pct": 95,
+      "start_ts": 1796641849.0235791
+    }
+  ],
+  "repeat": 2,
+  "retries": 0,
+  "rows": 1000000,
+  "run_id": "C_r2",
+  "status": "success"
+}

@@ -1,0 +1,60 @@
+{
+  "Fs": 1.0,
+  "Uh": 0.0,
+  "adaptation_times": [],
+  "audit_record": {
+    "Fs": 1,
+    "built_columns": "k",
+    "built_type": "BTREE",
+    "built_unique": false,
+    "cell": "E",
+    "columns_match": true,
+    "engine": "MEMORY",
+    "explain_key": "idx_k",
+    "index": "idx_k",
+    "index_usage_confirmed": true,
+    "notes": "",
+    "requested_columns": "k",
+    "requested_type": "BTREE",
+    "requested_unique": false,
+    "sources_agree": true,
+    "type_match": true,
+    "unique_match": true
+  },
+  "cell": "E",
+  "continuity_warnings": [],
+  "cpu_sets": {
+    "driver": "0-1",
+    "mysql": "2-3"
+  },
+  "dataset_fallback": false,
+  "derived_seed": 8386190880678248994,
+  "git_commit_hash": "4ac5acf21eda0f4124c69405d98a9a11a70898f0",
+  "image_tag": "mysql:8.4",
+  "mysql_version": "mysql:8.4",
+  "phase_timestamps": [
+    {
+      "end_ts": 1796653271.8605673,
+      "phase_no": 1,
+      "read_pct": 95,
+      "start_ts": 1796652971.530588
+    },
+    {
+      "end_ts": 1796653572.1833432,
+      "phase_no": 2,
+      "read_pct": 10,
+      "start_ts": 1796653271.8605673
+    },
+    {
+      "end_ts": 1796653872.469194,
+      "phase_no": 3,
+      "read_pct": 95,
+      "start_ts": 1796653572.1833432
+    }
+  ],
+  "repeat": 1,
+  "retries": 0,
+  "rows": 1000000,
+  "run_id": "E_r1",
+  "status": "success"
+}

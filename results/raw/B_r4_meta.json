@@ -1,0 +1,87 @@
+{
+  "Fs": 1.0,
+  "Uh": 0.2511077612835399,
+  "adaptation_times": [
+    {
+      "adaptation_time_s": 2.779,
+      "cell_id": "B",
+      "detail": "stabilized at t=303.19s (dt=2.78s)",
+      "epsilon": 0.02,
+      "median_window": 5,
+      "method": "moving_median(5)+range_band(W=10,eps=0.02)",
+      "stabilization_window": 10,
+      "stabilized": true,
+      "steady_value": 0.3167775365898454,
+      "transition_no": 1,
+      "transition_t": 300.40897369384766
+    },
+    {
+      "adaptation_time_s": 0.672,
+      "cell_id": "B",
+      "detail": "stabilized at t=601.44s (dt=0.67s)",
+      "epsilon": 0.02,
+      "median_window": 5,
+      "method": "moving_median(5)+range_band(W=10,eps=0.02)",
+      "stabilization_window": 10,
+      "stabilized": true,
+      "steady_value": 0.24899107432173684,
+      "transition_no": 2,
+      "transition_t": 600.7655410766602
+    }
+  ],
+  "audit_record": {
+    "Fs": 1,
+    "built_columns": "k",
+    "built_type": "BTREE",
+    "built_unique": false,
+    "cell": "B",
+    "columns_match": true,
+    "engine": "INNODB",
+    "explain_key": "idx_k",
+    "index": "idx_k",
+    "index_usage_confirmed": true,
+    "notes": "",
+    "requested_columns": "k",
+    "requested_type": "BTREE",
+    "requested_unique": false,
+    "sources_agree": true,
+    "type_match": true,
+    "unique_match": true
+  },
+  "cell": "B",
+  "continuity_warnings": [],
+  "cpu_sets": {
+    "driver": "0-1",
+    "mysql": "2-3"
+  },
+  "dataset_fallback": false,
+  "derived_seed": 15581366664648016091,
+  "git_commit_hash": "4ac5acf21eda0f4124c69405d98a9a11a70898f0",
+  "image_tag": "mysql:8.4",
+  "mysql_version": "mysql:8.4",
+  "phase_timestamps": [
+    {
+      "end_ts": 1796652215.3196254,
+      "phase_no": 1,
+      "read_pct": 95,
+      "start_ts": 1796651914.9106517
+    },
+    {
+      "end_ts": 1796652515.6761928,
+      "phase_no": 2,
+      "read_pct": 10,
+      "start_ts": 1796652215.3196254
+    },
+    {
+      "end_ts": 1796652815.9613333,
+      "phase_no": 3,
+      "read_pct": 95,
+      "start_ts": 1796652515.6761928
+    }
+  ],
+  "repeat": 4,
+  "retries": 0,
+  "rows": 1000000,
+  "run_id": "B_r4",
+  "status": "success"
+}
